@@ -1,0 +1,6 @@
+{
+  "name": "SmartCampus – College Management Portal",
+  "description": "Complete engineering college management platform for administration, students, faculty, attendance, fees, exams, timetables, and departments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
